@@ -36,7 +36,7 @@ https://github.com/mohamed-elhon/mg-gx-releases
 
 - التطبيق مش تابع لأي شركة مصنّعة.
 - السورس مش منشور في الريبو ده — الريبو ده للإصدارات بس.
-
+https://github.com/mohamed-elhon/mg-gx-releases/releases/latest
 ## من تصميم وبرمجة
 
 محمد جمعة
